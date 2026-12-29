@@ -8,7 +8,7 @@ GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳
 | --- | --- | --- |
 | **GPT白龙娘** | 银紫色箭头闪过流光，白龙娘轻轻眨眼，等待时水晶环绕 | [GPT白龙娘 ZIP · 21.3 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/GPT%E7%99%BD%E9%BE%99%E5%A8%98-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
 | **克劳德** | 琥珀色箭头下的流苏轻摆，等待时克劳德捧书，金星绕行 | [克劳德 ZIP · 24.2 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/%E5%85%8B%E5%8A%B3%E5%BE%B7-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
-| **Gemini 星瞳猫耳** | 蓝紫水晶流光、异色星瞳、猫耳偶像、等待星轨 | [Gemini ZIP · 3.9 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Gemini-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
+| **Gemini 星瞳猫耳** | 猫耳少女抱着水晶箭头眨眼，彩光掠过箭面，等待时双星环绕 | [Gemini ZIP · 24.6 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Gemini-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
 
 ## GPT白龙娘
 
@@ -20,11 +20,13 @@ GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳
 
 ## Gemini 星瞳猫耳
 
-[![Gemini 的 17 款指针动态预览：蓝紫水晶、星瞳猫耳、星轨](<previews/Gemini-动态预览.gif>)](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Gemini-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip)
+[![Gemini 全套 17 款指针动态预览，含粉金异色瞳猫耳少女、水晶箭头与双星](previews/Gemini-动态预览.gif)](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Gemini-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip)
 
-- 4 款动画（正常选择 18 帧，文本选择、不可用、等待中各 12 帧）和 13 款静态；32、40、48、56、64、72、80、96、112、128 px 共 10 档。
-- 非官方同人主题，采用为本项目独立绘制的矢量角色和指针，不含 Google 官方素材；ZIP 内附原创图形源代码、离线预览以及 SHA-256 文件校验表。
-- 一键安装会询问尺寸、校验所选文件并备份当前用户原指针。无需管理员权限或联网，支持手动安装。已核对 CUR/ANI 容器、热点、帧数与 ZIP 完整性，尚未在真实 Windows 环境试装。
+正常选择时，猫耳少女抱着箭头眨眼，星光沿水晶切面滑过。选择文字时，光点沿竖线升起。遇到不可用的操作，她会轻轻摇头。等待时，两颗四芒星绕着她转。
+
+- 正常选择、文本选择和不可用各有 18 帧，等待有 24 帧。箭尖、指尖和笔尖都是实际点击位置。
+- 这是非官方同人主题。角色和配饰使用图像生成工具按静态参考图重绘，动画重新设计。压缩包内附透明原画、绘制记录和离线试用页。
+- 已在 Windows 上逐一加载 17 款指针的 10 档尺寸，并在隔离环境中验证安装、备份和还原流程。
 
 ## 试用与安装
 
