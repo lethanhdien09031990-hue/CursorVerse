@@ -1,6 +1,6 @@
 # CursorVerse · Windows 动态鼠标指针
 
-GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳
+GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳 · Grok 吸血鬼大小姐
 
 每套包含 **17 款指针**，其中 4 款动态、13 款静态。每款都提供 32 至 128 像素的 10 档尺寸。下载后可先在浏览器里离线试用。
 
@@ -9,6 +9,7 @@ GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳
 | **GPT白龙娘** | 银紫色箭头闪过流光，白龙娘轻轻眨眼，等待时水晶环绕 | [GPT白龙娘 ZIP · 21.3 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/GPT%E7%99%BD%E9%BE%99%E5%A8%98-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
 | **克劳德** | 琥珀色箭头下的流苏轻摆，等待时克劳德捧书，金星绕行 | [克劳德 ZIP · 24.2 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/%E5%85%8B%E5%8A%B3%E5%BE%B7-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
 | **Gemini 星瞳猫耳** | 猫耳少女抱着水晶箭头眨眼，彩光掠过箭面，等待时双星环绕 | [Gemini ZIP · 24.6 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Gemini-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
+| **Grok 吸血鬼大小姐** | 黑金箭头上的红心闪过一道光，等待时两只小蝙蝠绕着金发大小姐飞 | [Grok ZIP · 24.4 MiB](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Grok-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip) |
 
 ## GPT白龙娘
 
@@ -27,6 +28,16 @@ GPT白龙娘 · 克劳德 · Gemini 星瞳猫耳
 - 正常选择、文本选择和不可用各有 18 帧，等待有 24 帧。箭尖、指尖和笔尖都是实际点击位置。
 - 这是非官方同人主题。角色和配饰使用图像生成工具按静态参考图重绘，动画重新设计。压缩包内附透明原画、绘制记录和离线试用页。
 - 已在 Windows 上逐一加载 17 款指针的 10 档尺寸，并在隔离环境中验证安装、备份和还原流程。
+
+## Grok 吸血鬼大小姐
+
+[![Grok 全套 17 款指针动态预览，含红心箭头、蝠翼钢笔和蕾丝白手套](previews/Grok-动态预览.gif)](https://github.com/lethanhdien09031990-hue/CursorVerse/raw/refs/heads/main/downloads/Grok-Windows%E9%BC%A0%E6%A0%87%E6%8C%87%E9%92%88.zip)
+
+大小姐抱着红心箭头眨眼。选择文字时，她趴在指针顶端看着金光上移。遇到不可用的操作，她会在红圈里轻轻摇头。等待时，两只小蝙蝠绕着她飞。
+
+- 正常选择、文本选择和不可用各有 18 帧，等待有 24 帧。动画播放时，点击位置保持固定。
+- 这是非官方同人主题。角色和配饰按静态参考图重绘，动画重新设计。压缩包里附有透明原画、绘制记录和离线试用页。
+- 已在 Windows 的 32 位和 64 位进程中逐一加载全部指针和尺寸，并在隔离环境中验证从 Gemini 切换到 Grok 再恢复 Gemini 的流程。
 
 ## 试用与安装
 
